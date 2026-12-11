@@ -1,2 +1,11 @@
-# Merry-Christmas-
-当代码遇见浪漫 · 粒子圣诞树（Merry Christmas圣诞树）
+# Merry Christmas 圣诞树
+
+一个单文件的粒子圣诞树页面，融合 GitHub ZekangLi-Zico/Christmas-Tree 的视觉元素。
+
+- 密实圆锥粒子树 + 粉色螺旋光带 + 金色交织光带
+- 星芒彩灯、金色闪粉、树顶实心爱心与放射光芒
+- 雪花飘落、地面光环、礼物、代码打字面板、祝福语
+- 5 套主题、聚散动画、重播、背景音乐
+- 自适应桌面端与移动端，所有 HTML/CSS/JS/SVG 均内嵌于单个文件
+
+打开 `index.html` 即可运行，无需任何依赖。
